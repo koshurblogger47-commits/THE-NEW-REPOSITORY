@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sarcoma Smash!</title>
+
+<link rel="stylesheet" href="FINAL CSS.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- INSTRUCTIONS SCREEN -->
+<div id="instructionsScreen" class="screen">
+<h2 class="sectionTitle">INSTRUCTIONS</h2>
+
+<div class="textBox">
+<p>Use <b>LEFT/RIGHT KEYS</b> or your <b>MOUSE</b> to move the paddle.</p>
+<p>On phones, <b>drag your finger</b>.</p>
+<p>Hit the ball to earn points and answer quiz questions.</p>
+<p>If you answer <b>incorrectly three times</b>, the game ends.</p>
+<p>Answer <b>five questions correctly in a row</b> to win!</p>
+</div>
+
+<div class="buttonRow">
+<button onclick="startGame()">START GAME</button>
+</div>
+</div>
+
+<!-- GAME SCREEN -->
+<div id="gameScreen" class="hidden">
+<div id="score">Score: 0</div>
+<canvas id="gameCanvas"></canvas>
+</div>
+
+<!-- QUIZ POPUP -->
+<div id="quizPopup" class="popup hidden">
+<p id="quizQuestion"></p>
+<div id="quizAnswers"></div>
+<p id="quizResult"></p>
+<button id="quizContinue" class="hidden" onclick="resumeGame()">CONTINUE</button>
+</div>
+
+<!-- GAME OVER SCREEN -->
+<div id="gameOverScreen" class="screen hidden">
+<h1 class="gameOverTitle">GAME OVER</h1>
+<button onclick="restartGame()">RESTART</button>
+</div>
+
+<!-- WIN SCREEN -->
+<div id="winScreen" class="screen hidden">
+<h1 class="gameOverTitle">YOU WIN!</h1>
+<button onclick="restartGame()">RESTART</button>
+</div>
+
+<script src="FINAL JAVA SCRIPT.js"></script>
+</body>
+</html>
